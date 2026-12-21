@@ -2,6 +2,7 @@
   "name": "ai-bookmark-brain",
   "description": "AI-powered bookmark summarization and intelligent search",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "version": "0.1.0",
   "type": "module",
   "scripts": {
